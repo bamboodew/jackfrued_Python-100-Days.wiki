@@ -2,6 +2,7 @@ Welcome to the jackfrued_Python-100-Days wiki!
 
 ### 1、《奥特曼打小怪兽》
 ![](https://raw.githubusercontent.com/bamboodew/jackfrued_Python-100-Days/master/Day009_Object-OrientedProgramming/Ultraman_Fight_Monsters.png)
+
     # 设定奥特曼的属性：名字、生命值hp、魔法值mp
     ultraman = Ultraman('Luo', 1000, 120)
     # 设定怪兽1的属性：名字、生命值hp
