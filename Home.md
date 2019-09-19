@@ -1,7 +1,6 @@
 Welcome to the jackfrued_Python-100-Days wiki!
 
 ### 1、《奥特曼打小怪兽》的主函数
-    `
     # 设定奥特曼的属性：名字、生命值hp、魔法值mp
     ultraman = Ultraman('Luo', 1000, 120)
     # 设定怪兽1的属性：名字、生命值hp
@@ -67,7 +66,6 @@ Welcome to the jackfrued_Python-100-Days wiki!
         print('%s奥特曼胜利！' % ultraman.name)
     else:
         print('小怪兽胜利！')
-    `
 
 ### 2、__str__和__repr__的关系
 ![](https://raw.githubusercontent.com/bamboodew/jackfrued_Python-100-Days/master/Day009_Object-OrientedProgramming/str_repr_obj.png)
