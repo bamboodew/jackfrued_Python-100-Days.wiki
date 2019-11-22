@@ -71,3 +71,9 @@ Welcome to the jackfrued_Python-100-Days wiki!
 
 ### 2、__str__和__repr__的关系
 ![](https://raw.githubusercontent.com/bamboodew/jackfrued_Python-100-Days/master/Day009_Object-OrientedProgramming/str_repr_obj.png)
+
+### 3、React
+React 是一个用于构建用户界面的 JAVASCRIPT 库。
+React 主要用于构建UI，很多人认为 React 是 MVC 中的 V（视图）。
+React 起源于 Facebook 的内部项目，用来架设 Instagram 的网站，并于 2013 年 5 月开源。
+React 拥有较高的性能，代码逻辑非常简单，越来越多的人已开始关注和使用它。
